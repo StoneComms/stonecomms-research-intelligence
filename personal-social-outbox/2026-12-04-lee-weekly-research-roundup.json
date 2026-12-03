@@ -1,0 +1,49 @@
+{
+  "status": "ready",
+  "scheduledFor": "2026-12-04T11:00:00+00:00",
+  "timezone": "Europe/London",
+  "reportingPeriod": {
+    "start": "2026-11-26T16:59:18+00:00",
+    "end": "2026-12-03T16:59:18+00:00"
+  },
+  "dedupeUrls": [
+    "https://stonecomms.com/research/african-vaccine-manufacturing-procurement-regulatory-readiness-investment",
+    "https://stonecomms.com/research/fertiliser-finance-africa-trade-credit-farm-affordability-soil-health"
+  ],
+  "text": "There's a rather big difference between being told somebody wants to buy something and having an order you can take to the bank. And the difference matters whether you're making vaccines or growing maize.\n\nMy research team at StoneComms has been looking at African vaccine manufacturing. There's a welcome effort to buy more vaccines made on the continent, but one of the interesting details is how those purchases will be made. A proposed three-year procurement framework, for instance, would still depend on individual orders being placed.\n\nImagine trying to finance a factory, pay your staff and maintain the quality of your products while the timing and size of those orders remain uncertain. And for health ministries, there's a delicate balance between building a more dependable regional supply of vaccines and keeping them affordable enough to reach the people who need them.\n\nHere's the paper:\nhttps://stonecomms.com/research/african-vaccine-manufacturing-procurement-regulatory-readiness-investment\n\nA similar question came up in the team's work on fertiliser finance. Guarantees can help dealers borrow enough to stock their shops. But for the farmer, what matters is whether the right fertiliser is available before planting, what it costs to get it to the farm and whether the extra crop income will cover the bill.\n\nI particularly like the team's suggestion of keeping two connected sets of records: one for the finance and stock moving through the dealers, and another for what actually happens on the farms. You could have rising fertiliser sales and still have farmers struggling to repay loans, or buying nutrients that don't suit their soil. I'd want to know that before committing more money to a guarantee.\n\nhttps://stonecomms.com/research/fertiliser-finance-africa-trade-credit-farm-affordability-soil-health\n\nTomorrow we'll be sharing another paper, on drought insurance. It asks how quickly an insurance payment to a government can become practical help for a family facing a failed harvest. Those are two quite different events, and the time between them matters.\n\nI thought you might find these interesting. As ever, the papers are free to read. You can follow my research team here:\nhttps://www.linkedin.com/company/stonecomms/\n\nAnd if your organisation is working through a difficult question about African infrastructure, investment or development finance, do get in touch. I'd love to hear what you're trying to understand, and whether our research could help.\n\n#AfricanInfrastructure #DevelopmentFinance #VaccineManufacturing #FoodSecurity",
+  "publicationEvidence": {
+    "method": "Read-only Buffer audit matched to social-outbox processed receipts; unique company and personal LinkedIn identities verified",
+    "auditRunUrl": "https://github.com/StoneComms/stonecomms-research-intelligence/actions/runs/47157340445",
+    "checkedAt": "2026-12-03T17:00:49.282Z",
+    "published": [
+      {
+        "title": "African Vaccine Manufacturing: Procurement Commitments, Regulatory Readiness and Investment",
+        "articleUrl": "https://stonecomms.com/research/african-vaccine-manufacturing-procurement-regulatory-readiness-investment",
+        "businessPostId": "6b05e575d8711eba6d9442f3",
+        "sentAt": "2026-11-27T11:02:26.447Z",
+        "status": "sent"
+      },
+      {
+        "title": "Fertiliser Finance in Africa: Trade Credit, Farm Affordability and Soil Health",
+        "articleUrl": "https://stonecomms.com/research/fertiliser-finance-africa-trade-credit-farm-affordability-soil-health",
+        "businessPostId": "6b1123af659233990371e8c0",
+        "sentAt": "2026-12-03T11:00:58.630Z",
+        "status": "sent"
+      }
+    ]
+  },
+  "duplicateCheck": {
+    "result": "No existing personal request for 4 December (404) and no matching scheduled or sent personal roundup in live audit; 27 November personal roundup previewed vaccine manufacturing but did not cover or link its research page. Publisher performs live duplicate check."
+  },
+  "upcomingPreviews": [
+    {
+      "title": "Sovereign Drought Insurance in Africa: Payout Design and Household Delivery",
+      "articleUrl": "https://stonecomms.com/research/sovereign-drought-insurance-africa-payout-design-household-delivery",
+      "scheduledFor": "2026-12-05T11:00:00+00:00",
+      "promotionStatus": "scheduled",
+      "note": "Existing website research; company LinkedIn promotion not yet sent at audit."
+    }
+  ],
+  "peopleReferenced": [],
+  "linkedinMentions": []
+}
