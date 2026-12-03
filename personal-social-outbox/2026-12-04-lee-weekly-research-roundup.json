@@ -1,5 +1,5 @@
 {
-  "status": "ready",
+  "status": "processed",
   "scheduledFor": "2026-12-04T11:00:00+00:00",
   "timezone": "Europe/London",
   "reportingPeriod": {
@@ -45,5 +45,16 @@
     }
   ],
   "peopleReferenced": [],
-  "linkedinMentions": []
+  "linkedinMentions": [],
+  "processedAt": "2026-12-03T17:02:09.452Z",
+  "duplicate": false,
+  "result": {
+    "status": "created",
+    "bufferStatus": "scheduled",
+    "shareMode": "customScheduled",
+    "postId": "6b11a0913492fe7ac0c8c50a",
+    "dueAt": "2026-12-04T11:00:00.000Z",
+    "sentAt": null,
+    "externalLink": null
+  }
 }
