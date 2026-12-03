@@ -1,0 +1,42 @@
+{
+  "status": "processed",
+  "channels": [
+    "linkedin"
+  ],
+  "articleUrl": "https://stonecomms.com/research/fertiliser-finance-africa-trade-credit-farm-affordability-soil-health",
+  "scheduledFor": "2026-12-03T11:00:00.000Z",
+  "text": "Fertiliser Finance in Africa: Trade Credit, Farm Affordability and Soil Health\n\nA guarantee can get fertiliser into a dealer's warehouse. It cannot tell a farmer whether the input will arrive before planting, suit the field or pay for itself at harvest. The investment case for fertiliser finance turns on the distance between those two decisions. Evidence from Kenya, Tanzania and Sierra Leone shows how funders can make that distance visible before they expand a facility.\n\nRead the full StoneComms research:\nhttps://stonecomms.com/research/fertiliser-finance-africa-trade-credit-farm-affordability-soil-health?utm_source=linkedin&utm_medium=organic_social&utm_campaign=fertiliser-finance-africa-trade-credit-farm-affordability-soil-health&utm_content=2026-12-03-main-post\n\n#AfricanInfrastructure #DevelopmentFinance #StoneComms",
+  "media": [
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/6a92be796568d7e2b4121557/6b1040e22da1b0678c7c6d3f_stonecomms-fertiliser-finance-africa-trade-credit-farm-affordability-soil-health-hero.png",
+      "alt": "A farmer shows soil to an agricultural adviser beside crop rows, with a worker moving sacks on a handcart behind them."
+    }
+  ],
+  "heroEvidence": {
+    "articleUrl": "https://stonecomms.com/research/fertiliser-finance-africa-trade-credit-farm-affordability-soil-health",
+    "imageUrl": "https://cdn.prod.website-files.com/6a92be796568d7e2b4121557/6b1040e22da1b0678c7c6d3f_stonecomms-fertiliser-finance-africa-trade-credit-farm-affordability-soil-health-hero.png",
+    "alt": "A farmer shows soil to an agricultural adviser beside crop rows, with a worker moving sacks on a handcart behind them.",
+    "sha256": "c4cb67d58f4d3f3e7580082624e48c5df3ccb370ea3604386c5d74d16fd85a55",
+    "contentType": "image/png",
+    "bytes": 3202935,
+    "checkedAt": "2026-12-03T08:09:17.857Z",
+    "source": "Exact image and alt text on the live production research article"
+  },
+  "sourceManifest": "webflow-publications/fertiliser-finance-africa-trade-credit-farm-affordability-soil-health.json",
+  "handoff": "Automatically prepared from published report title, standfirst and exact live hero; authorized cadence restoration 22 October 2026",
+  "processedAt": "2026-12-03T08:09:20.219Z",
+  "duplicate": false,
+  "results": [
+    {
+      "channel": "linkedin",
+      "status": "created",
+      "postId": "6b1123af659233990371e8c0",
+      "dueAt": "2026-12-03T11:00:00.000Z",
+      "sentAt": null,
+      "bufferStatus": "scheduled",
+      "externalLink": null,
+      "assetCount": 1
+    }
+  ]
+}
