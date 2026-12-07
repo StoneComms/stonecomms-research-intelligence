@@ -1,0 +1,42 @@
+{
+  "status": "processed",
+  "channels": [
+    "linkedin"
+  ],
+  "articleUrl": "https://stonecomms.com/research/green-mobility-finance-africa-risk-allocation-service-delivery",
+  "scheduledFor": "2026-12-08T11:00:00.000Z",
+  "text": "Green Mobility Finance in Africa: Risk Allocation and Service Delivery\n\nThe African Development Bank has announced up to US$250 million of its own resources for a facility spanning electric buses, two- and three-wheelers, charging, vehicle manufacturing and transitional gas buses. These investments face different risks and earn revenue in different ways. A development lender can reduce the cost of capital, but the harder question is whether the next dollar buys a dependable or more affordable journey. Evidence from East Africa and Nigeria shows why the facility should test that proposition at project level.\n\nRead the full StoneComms research:\nhttps://stonecomms.com/research/green-mobility-finance-africa-risk-allocation-service-delivery?utm_source=linkedin&utm_medium=organic_social&utm_campaign=green-mobility-finance-africa-risk-allocation-service-delivery&utm_content=2026-12-08-main-post\n\n#AfricanInfrastructure #DevelopmentFinance #StoneComms",
+  "media": [
+    {
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/6a92be796568d7e2b4121557/6b167b0d44e7d7f61f64314a_stonecomms-green-mobility-finance-africa-risk-allocation-service-delivery-hero.png",
+      "alt": "Passengers board a teal bus at a shaded interchange, with another bus beside the depot."
+    }
+  ],
+  "heroEvidence": {
+    "articleUrl": "https://stonecomms.com/research/green-mobility-finance-africa-risk-allocation-service-delivery",
+    "imageUrl": "https://cdn.prod.website-files.com/6a92be796568d7e2b4121557/6b167b0d44e7d7f61f64314a_stonecomms-green-mobility-finance-africa-risk-allocation-service-delivery-hero.png",
+    "alt": "Passengers board a teal bus at a shaded interchange, with another bus beside the depot.",
+    "sha256": "b7b2b9c7f3fcb8c0540a848bf22a78d568f7348722aa0e599da5c4f4c14d8869",
+    "contentType": "image/png",
+    "bytes": 3069090,
+    "checkedAt": "2026-12-07T21:49:11.607Z",
+    "source": "Exact image and alt text on the live production research article"
+  },
+  "sourceManifest": "webflow-publications/green-mobility-finance-africa-risk-allocation-service-delivery.json",
+  "handoff": "Automatically prepared from published report title, standfirst and exact live hero; authorized cadence restoration 22 October 2026",
+  "processedAt": "2026-12-07T21:49:13.735Z",
+  "duplicate": false,
+  "results": [
+    {
+      "channel": "linkedin",
+      "status": "created",
+      "postId": "6b1729d9cb9b844d87ded012",
+      "dueAt": "2026-12-08T11:00:00.000Z",
+      "sentAt": null,
+      "bufferStatus": "scheduled",
+      "externalLink": null,
+      "assetCount": 1
+    }
+  ]
+}
