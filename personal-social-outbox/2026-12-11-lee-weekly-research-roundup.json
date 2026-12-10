@@ -1,0 +1,48 @@
+{
+  "status": "ready",
+  "scheduledFor": "2026-12-11T11:00:00+00:00",
+  "timezone": "Europe/London",
+  "reportingPeriod": {
+    "start": "2026-12-03T16:59:35+00:00",
+    "end": "2026-12-10T16:59:35+00:00"
+  },
+  "dedupeUrls": [
+    "https://stonecomms.com/research/sovereign-drought-insurance-africa-payout-design-household-delivery",
+    "https://stonecomms.com/research/green-mobility-finance-africa-risk-allocation-service-delivery"
+  ],
+  "text": "When you insure your home, you’re probably less interested in the date your insurer approves the claim than in when you can actually get the roof fixed. I’ve been thinking about that distinction on a rather different scale this week.\n\nMy research team at StoneComms has been looking at how African governments insure themselves against drought. The idea makes sense: arrange some of the money in advance rather than scramble for it when crops fail.\n\nBut an insurer can pay a government on time and a family can still be waiting for help. The team looked at evidence from Ghana, Zambia and Malawi and suggests watching three clocks: when action becomes necessary, when the money is available to spend, and when people can actually use the assistance.\n\nI rather like that way of looking at it. It helps a finance ministry decide whether another insurance premium is worth paying, or whether some of the money would be better spent making sure the help gets through before food runs short.\n\nhttps://stonecomms.com/research/sovereign-drought-insurance-africa-payout-design-household-delivery\n\nThe other paper is about the African Development Bank's decision to earmark up to $250 million for green mobility in Africa.\n\nThink about an electric motorcycle taxi. A rider might spend less on energy than on petrol, but if they spend half an hour waiting for a battery, that's half an hour they're not earning. A charging network needs enough paying riders to cover its costs, too.\n\nOur researchers suggest assessing three things separately: whether the operator can make the finances work, whether passengers and riders get a better service, and whether the journeys really produce fewer emissions. Cheaper finance may help, but it doesn't guarantee all three.\n\nhttps://stonecomms.com/research/green-mobility-finance-africa-risk-allocation-service-delivery\n\nThere's another question the team has been looking into, which I hope to share more about soon: can smaller exporters get dependable access to the Lobito railway, or is the economics of moving large mining consignments rather different? The paper is already on our website.\n\nI thought you might enjoy these. They're free to read, and you can follow my team here:\nhttps://www.linkedin.com/company/stonecomms/\n\nIf you're wrestling with an African infrastructure or investment question of your own, do get in touch. I always enjoy hearing what people are working on and whether our research could help.\n\n#AfricanInfrastructure #DevelopmentFinance #ClimateResilience #ElectricMobility",
+  "publicationEvidence": {
+    "method": "Read-only Buffer audit matched to social-outbox processed receipts; unique company and personal LinkedIn identities verified",
+    "auditRunUrl": "https://github.com/StoneComms/stonecomms-research-intelligence/actions/runs/48600111750",
+    "checkedAt": "2026-12-10T17:01:54.111Z",
+    "published": [
+      {
+        "title": "Sovereign Drought Insurance in Africa: Payout Design and Household Delivery",
+        "articleUrl": "https://stonecomms.com/research/sovereign-drought-insurance-africa-payout-design-household-delivery",
+        "businessPostId": "6b1123b0dd77196207575a5e",
+        "sentAt": "2026-12-05T11:02:28.036Z",
+        "status": "sent"
+      },
+      {
+        "title": "Green Mobility Finance in Africa: Risk Allocation and Service Delivery",
+        "articleUrl": "https://stonecomms.com/research/green-mobility-finance-africa-risk-allocation-service-delivery",
+        "businessPostId": "6b1729d9cb9b844d87ded012",
+        "sentAt": "2026-12-08T11:02:01.421Z",
+        "status": "sent"
+      }
+    ]
+  },
+  "duplicateCheck": {
+    "result": "No 11 December personal request (404); live audit found no scheduled or sent weekly roundup covering this reporting period. 4 December roundup previewed drought insurance without its URL; 9 December standalone personal mobility post is not a weekly roundup. The present roundup contains distinct original editorial copy. Publisher performs live duplicate checks."
+  },
+  "upcomingPreviews": [
+    {
+      "title": "The Lobito Corridor: Rail Freight Access and Financing in Angola, the DRC and Zambia",
+      "articleUrl": "https://stonecomms.com/research/lobito-corridor-rail-freight-access-financing",
+      "promotionStatus": "website-published; LinkedIn promotion not verified",
+      "note": "Materially completed research; tentative editorial preview only, no confirmed next-week promotion date."
+    }
+  ],
+  "peopleReferenced": [],
+  "linkedinMentions": []
+}
